@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "parcaBaseUrl": "http://127.0.0.1:7070",
+  "allowedOrigins": ["http://127.0.0.1:7070"],
+  "windowMinutes": 15,
+  "gpuProfilesEnabled": true,
+  "correlation": {
+    "clusterLabel": "cluster",
+    "namespaceLabel": "namespace",
+    "workloadLabel": "workload",
+    "podLabel": "pod",
+    "containerLabel": "container",
+    "runLabel": "run_id",
+    "workloadIdentityLabelKeys": ["demo.simonepri.dev/workload"],
+    "runIdentityLabelKeys": ["demo.simonepri.dev/run-id"]
+  }
+}
