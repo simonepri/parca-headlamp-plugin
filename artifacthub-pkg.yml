@@ -22,9 +22,9 @@ screenshots:
     url: >-
       https://raw.githubusercontent.com/simonepri/parca-headlamp-plugin/main/demo/pod-links.png
 annotations:
-  headlamp/plugin/archive-url: >-
+  headlamp/plugin/archive-url: https://github.com/simonepri/parca-headlamp-plugin/releases/download/parca-headlamp-plugin-v0.1.0/parca-headlamp-plugin-parca-headlamp-plugin-v0.1.0.tar.gz
     https://github.com/simonepri/parca-headlamp-plugin/releases/download/v0.1.0/parca-headlamp-plugin-0.1.0.tar.gz
-  headlamp/plugin/archive-checksum: SHA256:ceabefde2a2a3231b3ff6a160ad28f19aac5fe751d9e5f680ccc7604fae4ed71
+  headlamp/plugin/archive-checksum: SHA256:
   headlamp/plugin/version-compat: '>=0.25'
   headlamp/plugin/distro-compat: in-cluster,web,docker-desktop,desktop
 install: |
