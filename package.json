@@ -1,6 +1,6 @@
 {
   "name": "@simonepri/parca-headlamp-plugin",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Origin-allowlisted Parca and ParcaGPU links for Headlamp resource views",
   "license": "MIT",
   "private": false,
